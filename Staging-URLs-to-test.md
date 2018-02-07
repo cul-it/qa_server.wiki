@@ -1,6 +1,6 @@
 # All URLs should produce results...
 
-**Legend**
+**Legend** 
 ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) Good
 ![has_issue](https://user-images.githubusercontent.com/6855473/29390976-e7d5999e-82c1-11e7-8008-767b53005a8b.png) Unknown
 ![not_started](https://user-images.githubusercontent.com/6855473/29390980-ed0c9476-82c1-11e7-9ee1-2592cecaf10b.png) Broken
