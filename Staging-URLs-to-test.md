@@ -19,8 +19,8 @@
 | | LoC names | personal_name | ld4l_cache | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/locnames_ld4l_cache/personal_name?q=mark+twain&maxRecords=2 |
 | | LoC names | corporate_name | ld4l_cache | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/locnames_ld4l_cache/corporate_name?q=mark+twain&maxRecords=2 |
 | | LoC names | title | ld4l_cache | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/locnames_ld4l_cache/title?q=mark+twain&maxRecords=2 |
-| | NALT | | direct | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/nalt_direct/6475822 |
-| | NALT | | direct | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/nalt_direct?q=milk&maxRecords=2 |
+| X | NALT | | direct | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/nalt_direct/6475822 | no implicit conversion of nil into String |
+| X | NALT | | direct | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/nalt_direct?q=milk&maxRecords=2 | bad argument (expected URI object or URI string) |
 | | NALT | | nalt_cornell | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/nalt_local/6475822 |
 | | NALT | | nalt_cornell | search |  http://elr37-dev.library.cornell.edu/qa/search/linked_data/nalt_local?q=milk&maxRecords=2 |
 | | OCLCFAST | | direct | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/oclcfast_direct/1914919 |
