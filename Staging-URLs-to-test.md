@@ -23,7 +23,7 @@
 | X | NALT | | direct | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/nalt_direct?q=milk&maxRecords=2 | bad argument (expected URI object or URI string) |
 | X | NALT | | nalt_cornell | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/nalt_local/6475822 | no implicit conversion of nil into String |
 | X | NALT | | nalt_cornell | search |  http://elr37-dev.library.cornell.edu/qa/search/linked_data/nalt_local?q=milk&maxRecords=2 | Failed to open TCP connection to your.skosmos.server.host:80 (getaddrinfo: Name or service not known) |
-| | OCLCFAST | | direct | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/oclcfast_direct/1914919 |
+| X | OCLCFAST | | direct | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/oclcfast_direct/1914919 | undefined method `each' for nil:NilClass |
 | | OCLCFAST | | direct | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/oclcfast_direct?q=mark%20twain&maximumRecords=2 |
 | | OCLCFAST | personal_name | direct | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/oclcfast_direct/personal_name?q=mark%20twain&maximumRecords=2 |
 | | OCLCFAST | corporate_name | direct | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/oclcfast_direct/corporate_name?q=mark%20twain&maximumRecords=2 |
