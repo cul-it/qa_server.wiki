@@ -7,7 +7,7 @@
 
 | Status | Authority | Subauthority | Service | Action | URL to test | Comment |
 | ------ | --------- | ------------ | ------- | ------ | ----------- | ------- |
-| ![not_started](https://user-images.githubusercontent.com/6855473/29390980-ed0c9476-82c1-11e7-9ee1-2592cecaf10b.png) | Agrovoc | | direct | term | http://localhost:3006/qa/show/linked_data/agrovoc_direct/c_9513 | undefined method `each' for nil:NilClass |
+| ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | Agrovoc | | direct | term | http://localhost:3006/qa/show/linked_data/agrovoc_direct/c_9513 | undefined method `each' for nil:NilClass |
 | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | Agrovoc | | direct | search | http://localhost:3006/qa/search/linked_data/agrovoc_direct?q=buttermilk&maxRecords=2 |
 | ![not_started](https://user-images.githubusercontent.com/6855473/29390980-ed0c9476-82c1-11e7-9ee1-2592cecaf10b.png) | dbPedia | | ld4l_cache | term | http://localhost:3006/qa/show/linked_data/dbpedia_ld4l_cache/Barack_Obama | no implicit conversion of nil into String |
 | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | dbPedia | | ld4l_cache | search | http://localhost:3006/qa/search/linked_data/dbpedia_ld4l_cache?q=Barack%20Obama&maxRecords=2 |
