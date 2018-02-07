@@ -10,7 +10,7 @@
 | √ | geonames | | direct | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/geonames_direct?q=Ithaca&maximumRecords=2 |
 | X | geonames | | ld4l_cache | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/geonames_ld4l_cache/6475822 | no implicit conversion of nil into String ||
 | | geonames | | ld4l_cache | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/geonames_ld4l_cache?q=Ithaca&maxRecords=2 |
-| | LoC genres | | ld4l_cache | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/locgenres_ld4l_cache/6475822 |
+| X | LoC genres | | ld4l_cache | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/locgenres_ld4l_cache/6475822 | no implicit conversion of nil into String |
 | | LoC genres | | ld4l_cache | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/locgenres_ld4l_cache?q=animation&maxRecords=2 |
 | | LoC subjects | | ld4l_cache | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/locsubjects_ld4l_cache/6475822 |
 | | LoC subjects | | ld4l_cache | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/locsubjects_ld4l_cache?q=science&maxRecords=2 |
