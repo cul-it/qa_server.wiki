@@ -1,42 +1,33 @@
 # All URLs should produce results...
 
-## Agrovoc
-* http://elr37-dev.library.cornell.edu/qa/show/linked_data/agrovoc_direct/c_9513
-* http://elr37-dev.library.cornell.edu/qa/search/linked_data/agrovoc_direct?q=buttermilk&maxRecords=2
-
-## Dbpedia
-* http://elr37-dev.library.cornell.edu/qa/show/linked_data/dbpedia_ld4l_cache/Barack_Obama
-* http://elr37-dev.library.cornell.edu/qa/search/linked_data/dbpedia_ld4l_cache?q=Barack%20Obama&maxRecords=2
-
-## Geonames
-* http://elr37-dev.library.cornell.edu/qa/show/linked_data/geonames_direct/6475822
-* http://elr37-dev.library.cornell.edu/qa/search/linked_data/geonames_direct?q=Ithaca&maximumRecords=2
-
-* http://elr37-dev.library.cornell.edu/qa/show/linked_data/geonames_ld4l_cache/6475822
-* http://elr37-dev.library.cornell.edu/qa/search/linked_data/geonames_ld4l_cache?q=Ithaca&maxRecords=2
-
-## LoC
-* http://elr37-dev.library.cornell.edu/qa/show/linked_data/locgenres_ld4l_cache/6475822
-* http://elr37-dev.library.cornell.edu/qa/search/linked_data/locgenres_ld4l_cache?q=animation&maxRecords=2
-
-* http://elr37-dev.library.cornell.edu/qa/show/linked_data/locsubjects_ld4l_cache/6475822
-* http://elr37-dev.library.cornell.edu/qa/search/linked_data/locsubjects_ld4l_cache?q=science&maxRecords=2
-
-* http://elr37-dev.library.cornell.edu/qa/show/linked_data/locnames_ld4l_cache/6475822
-* http://elr37-dev.library.cornell.edu/qa/search/linked_data/locnames_ld4l_cache?q=mark%20twain&maxRecords=2
-* http://elr37-dev.library.cornell.edu/qa/search/linked_data/locnames_ld4l_cache/personal_name?q=mark+twain&maxRecords=2
-* http://elr37-dev.library.cornell.edu/qa/search/linked_data/locnames_ld4l_cache/corporate_name?q=mark+twain&maxRecords=2
-* http://elr37-dev.library.cornell.edu/qa/search/linked_data/locnames_ld4l_cache/title?q=mark+twain&maxRecords=2
-
-## NALT
-
-* http://elr37-dev.library.cornell.edu/qa/show/linked_data/nalt_direct/6475822
-* http://elr37-dev.library.cornell.edu/qa/search/linked_data/nalt_direct?q=milk&maxRecords=2
-
-* http://elr37-dev.library.cornell.edu/qa/show/linked_data/nalt_local/6475822
-* http://elr37-dev.library.cornell.edu/qa/search/linked_data/nalt_local?q=milk&maxRecords=2
-
-
-## OCLC FAST
-* http://elr37-dev.library.cornell.edu/qa/show/linked_data/oclcfast_direct/1914919
-* http://elr37-dev.library.cornell.edu/qa/search/linked_data/oclcfast_direct?q=mark%20twain&maximumRecords=2
+| Status | Authority | Subauthority | Service | Action | URL to test |
+| ------ | --------- | ------------ | ------- | ------ | ----------- |
+| | Agrovoc | | direct | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/agrovoc_direct/c_9513 |
+| | Agrovoc | | direct | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/agrovoc_direct?q=buttermilk&maxRecords=2 |
+| | dbPedia | | ld4l_cache | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/dbpedia_ld4l_cache/Barack_Obama |
+| | dbPedia | | ld4l_cache | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/dbpedia_ld4l_cache?q=Barack%20Obama&maxRecords=2 |
+| | geonames | | direct | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/geonames_direct/6475822 |
+| | geonames | | direct | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/geonames_direct?q=Ithaca&maximumRecords=2 |
+| | geonames | | ld4l_cache | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/geonames_ld4l_cache/6475822 |
+| | geonames | | ld4l_cache | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/geonames_ld4l_cache?q=Ithaca&maxRecords=2 |
+| | LoC genres | | ld4l_cache | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/locgenres_ld4l_cache/6475822 |
+| | LoC genres | | ld4l_cache | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/locgenres_ld4l_cache?q=animation&maxRecords=2 |
+| | LoC subjects | | ld4l_cache | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/locsubjects_ld4l_cache/6475822 |
+| | LoC subjects | | ld4l_cache | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/locsubjects_ld4l_cache?q=science&maxRecords=2 |
+| | LoC names | | ld4l_cache | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/locnames_ld4l_cache/6475822 |
+| | LoC names | | ld4l_cache | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/locnames_ld4l_cache?q=mark%20twain&maxRecords=2 |
+| | LoC names | personal_name | ld4l_cache | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/locnames_ld4l_cache/personal_name?q=mark+twain&maxRecords=2 |
+| | LoC names | corporate_name | ld4l_cache | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/locnames_ld4l_cache/corporate_name?q=mark+twain&maxRecords=2 |
+| | LoC names | title | ld4l_cache | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/locnames_ld4l_cache/title?q=mark+twain&maxRecords=2 |
+| | NALT | | direct | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/nalt_direct/6475822 |
+| | NALT | | direct | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/nalt_direct?q=milk&maxRecords=2 |
+| | NALT | | nalt_cornell | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/nalt_local/6475822 |
+| | NALT | | nalt_cornell | search |  http://elr37-dev.library.cornell.edu/qa/search/linked_data/nalt_local?q=milk&maxRecords=2 |
+| | OCLCFAST | | direct | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/oclcfast_direct/1914919 |
+| | OCLCFAST | | direct | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/oclcfast_direct?q=mark%20twain&maximumRecords=2 |
+| | OCLCFAST | personal_name | direct | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/oclcfast_direct/personal_name?q=mark%20twain&maximumRecords=2 |
+| | OCLCFAST | corporate_name | direct | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/oclcfast_direct/corporate_name?q=mark%20twain&maximumRecords=2 |
+| | OCLCFAST | | ld4l_cache | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/oclcfast_ld4l_cache/1914919 |
+| | OCLCFAST | | ld4l_cache | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/oclcfast_ld4l_cache?q=mark%20twain&maximumRecords=2 |
+| | OCLCFAST | personal_name | ld4l_cache | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/oclcfast_ld4l_cache/personal_name?q=mark%20twain&maximumRecords=2 |
+| | OCLCFAST | corporate_name | ld4l_cache | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/oclcfast_ld4l_cache/corporate_name?q=mark%20twain&maximumRecords=2 |
