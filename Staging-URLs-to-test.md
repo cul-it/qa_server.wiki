@@ -8,7 +8,7 @@
 | √ | dbPedia | | ld4l_cache | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/dbpedia_ld4l_cache?q=Barack%20Obama&maxRecords=2 |
 | X | geonames | | direct | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/geonames_direct/6475822 | no implicit conversion of nil into String |
 | √ | geonames | | direct | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/geonames_direct?q=Ithaca&maximumRecords=2 |
-| | geonames | | ld4l_cache | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/geonames_ld4l_cache/6475822 |
+| X | geonames | | ld4l_cache | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/geonames_ld4l_cache/6475822 | no implicit conversion of nil into String ||
 | | geonames | | ld4l_cache | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/geonames_ld4l_cache?q=Ithaca&maxRecords=2 |
 | | LoC genres | | ld4l_cache | term | http://elr37-dev.library.cornell.edu/qa/show/linked_data/locgenres_ld4l_cache/6475822 |
 | | LoC genres | | ld4l_cache | search | http://elr37-dev.library.cornell.edu/qa/search/linked_data/locgenres_ld4l_cache?q=animation&maxRecords=2 |
