@@ -9,7 +9,7 @@
 | ------ | --------- | ------------ | ------- | ------ | ----------- | ------- |
 | ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | Agrovoc | | direct | term | http://localhost:3006/qa/show/linked_data/agrovoc_direct/c_9513 |  |
 | ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | Agrovoc | | direct | search | http://localhost:3006/qa/search/linked_data/agrovoc_direct?q=buttermilk&maxRecords=2 |
-| ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | Agrovoc | | ld4l_cache | term | http://localhost:3006/qa/show/linked_data/agrovoc_ld4l_cache/c_9513 |  |
+| ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | Agrovoc | | ld4l_cache | term | http://localhost:3006/qa/show/linked_data/agrovoc_ld4l_cache/http%3A%2F%2Faims.fao.org%2Faos%2Fagrovoc%2Fc_9513 |  |
 | ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | Agrovoc | | ld4l_cache | search | http://localhost:3006/qa/search/linked_data/agrovoc_ld4l_cache?q=buttermilk&maxRecords=2 |
 | ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | dbPedia | | direct | term | http://localhost:3006/qa/show/linked_data/dbpedia_direct/http%3A%2F%2Fdbpedia%2Eorg%2Fresource%2FBarack_Obama |  |
 | ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | dbPedia | | ld4l_cache | term | http://localhost:3006/qa/show/linked_data/dbpedia_ld4l_cache/http%3A%2F%2Fdbpedia%2Eorg%2Fresource%2FBarack_Obama |  |
