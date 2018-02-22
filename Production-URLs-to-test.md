@@ -1,14 +1,16 @@
 # All URLs should produce results...
 
 **Legend** 
-![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) Good
-![unknown](https://user-images.githubusercontent.com/6855473/29390976-e7d5999e-82c1-11e7-8008-767b53005a8b.png) Unknown
-![broken](https://user-images.githubusercontent.com/6855473/29390980-ed0c9476-82c1-11e7-9ee1-2592cecaf10b.png) Broken
+![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) Good
+![has_issue](https://user-images.githubusercontent.com/6855473/29390976-e7d5999e-82c1-11e7-8008-767b53005a8b.png) Unknown
+![not_started](https://user-images.githubusercontent.com/6855473/29390980-ed0c9476-82c1-11e7-9ee1-2592cecaf10b.png) Broken
 
 | Status | Authority | Subauthority | Service | Action | URL to test | Comment |
 | ------ | --------- | ------------ | ------- | ------ | ----------- | ------- |
-| ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | Agrovoc | | direct | term | http://lookup.ld4l.org/qa/show/linked_data/agrovoc_direct/c_9513 |  |
+| ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | Agrovoc | | direct | term | http://lookup.ld4l.org/qa/show/linked_data/agrovoc_direct/http%3A%2F%2Faims%2Efao%2Eorg%2Faos%2Fagrovoc%2Fc_9513 |  |
 | ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | Agrovoc | | direct | search | http://lookup.ld4l.org/qa/search/linked_data/agrovoc_direct?q=buttermilk&maxRecords=2 |
+| ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | Agrovoc | | ld4l_cache | term | http://lookup.ld4l.org/qa/show/linked_data/agrovoc_ld4l_cache/http%3A%2F%2Faims%2Efao%2Eorg%2Faos%2Fagrovoc%2Fc_9513 |  |
+| ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | Agrovoc | | ld4l_cache | search | http://lookup.ld4l.org/qa/search/linked_data/agrovoc_ld4l_cache?q=buttermilk&maxRecords=2 |
 | ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | dbPedia | | direct | term | http://lookup.ld4l.org/qa/show/linked_data/dbpedia_direct/http%3A%2F%2Fdbpedia%2Eorg%2Fresource%2FBarack_Obama |  |
 | ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | dbPedia | | ld4l_cache | term | http://lookup.ld4l.org/qa/show/linked_data/dbpedia_ld4l_cache/http%3A%2F%2Fdbpedia%2Eorg%2Fresource%2FBarack_Obama |  |
 | ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | dbPedia | | ld4l_cache | search | http://lookup.ld4l.org/qa/search/linked_data/dbpedia_ld4l_cache?q=Barack%20Obama&maxRecords=2 |
@@ -19,11 +21,11 @@
 | ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | LoC | names | direct | term | http://lookup.ld4l.org/qa/show/linked_data/loc_direct/names/n92016188 |  |
 | ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | LoC | genre | direct | term | http://lookup.ld4l.org/qa/show/linked_data/loc_direct/genre/gf2011026370 |  |
 | ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | LoC | subjects | direct | term | http://lookup.ld4l.org/qa/show/linked_data/loc_direct/subjects/sh85118553 |  |
-| ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | LoC genres | | ld4l_cache | term | http://lookup.ld4l.org/qa/show/linked_data/locgenres_ld4l_cache/gf2011026370 |  |
+| ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | LoC genres | | ld4l_cache | term | http://lookup.ld4l.org/qa/show/linked_data/locgenres_ld4l_cache/http%3A%2F%2Fid%2Eloc%2Egov%2Fauthorities%2FgenreForms%2Fgf2011026141 |  |
 | ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | LoC genres | | ld4l_cache | search | http://lookup.ld4l.org/qa/search/linked_data/locgenres_ld4l_cache?q=animation&maxRecords=2 |
-| ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | LoC subjects | | ld4l_cache | term | http://lookup.ld4l.org/qa/show/linked_data/locsubjects_ld4l_cache/sh85118553 |
+| ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | LoC subjects | | ld4l_cache | term | http://lookup.ld4l.org/qa/show/linked_data/locsubjects_ld4l_cache/http%3A%2F%2Fid%2Eloc%2Egov%2Fauthorities%2Fsubjects%2Fsh2003008312 |
 | ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | LoC subjects | | ld4l_cache | search | http://lookup.ld4l.org/qa/search/linked_data/locsubjects_ld4l_cache?q=science&maxRecords=2 |
-| ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | LoC names | | ld4l_cache | term | http://lookup.ld4l.org/qa/show/linked_data/locnames_ld4l_cache/n92016188 |
+| ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | LoC names | | ld4l_cache | term | http://lookup.ld4l.org/qa/show/linked_data/locnames_ld4l_cache/http%3A%2F%2Fid%2Eloc%2Egov%2Fauthorities%2Fnames%2Fn92016188 |
 | ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | LoC names | | ld4l_cache | search | http://lookup.ld4l.org/qa/search/linked_data/locnames_ld4l_cache?q=mark%20twain&maxRecords=2 |
 | ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | LoC names | personal_name | ld4l_cache | search | http://lookup.ld4l.org/qa/search/linked_data/locnames_ld4l_cache/personal_name?q=mark+twain&maxRecords=2 |
 | ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | LoC names | corporate_name | ld4l_cache | search | http://lookup.ld4l.org/qa/search/linked_data/locnames_ld4l_cache/corporate_name?q=mark+twain&maxRecords=2 |
@@ -31,6 +33,8 @@
 | ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | NALT | | direct | term | http://lookup.ld4l.org/qa/show/linked_data/nalt_direct/http%3A%2F%2Flod%2Enal%2Eusda%2Egov%2Fnalt%2F20627 |  |
 | ![broken](https://user-images.githubusercontent.com/6855473/29390980-ed0c9476-82c1-11e7-9ee1-2592cecaf10b.png) | NALT | | nalt_cornell | term | http://lookup.ld4l.org/qa/show/linked_data/nalt_cornell/20627 |  |
 | ![broken](https://user-images.githubusercontent.com/6855473/29390980-ed0c9476-82c1-11e7-9ee1-2592cecaf10b.png) | NALT | | nalt_cornell | search |  http://lookup.ld4l.org/qa/search/linked_data/nalt_cornell?q=milk&maxRecords=2 | ERROR: Unable to connect to localhost:4040 (Connection refused) |
+| ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | NALT | | ld4l_cache | term | http://lookup.ld4l.org/qa/show/linked_data/nalt_ld4l_cache/http%3A%2F%2Flod%2Enal%2Eusda%2Egov%2Fnalt%2F106254 |
+| ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | NALT | | ld4l_cache | search | http://lookup.ld4l.org/qa/search/linked_data/nalt_ld4l_cache?q=mark%20twain&maximumRecords=2 |
 | ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | OCLCFAST | | direct | term | http://lookup.ld4l.org/qa/show/linked_data/oclcfast_direct/1914919 |  |
 | ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | OCLCFAST | | direct | search | http://lookup.ld4l.org/qa/search/linked_data/oclcfast_direct?q=mark%20twain&maximumRecords=2 |
 | ![good](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | OCLCFAST | personal_name | direct | search | http://lookup.ld4l.org/qa/search/linked_data/oclcfast_direct/personal_name?q=mark%20twain&maximumRecords=2 |
